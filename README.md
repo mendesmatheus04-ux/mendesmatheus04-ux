@@ -15,4 +15,4 @@
 Qualquer dúvida entre em contato
 <a href="mailto:mendes.matheus04@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
 
-![](https://tenor.com/pt-BR/view/rdr2-gif-25984578)
+![](div class="tenor-gif-embed" data-postid="17343942" data-share-method="host" data-aspect-ratio="1.77778" data-width="100%"><a href="https://tenor.com/view/shoot-pow-pew-pew-cowboy-gaming-gif-17343942">Shoot Pow GIF</a>from <a href="https://tenor.com/search/shoot-gifs">Shoot GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>)
